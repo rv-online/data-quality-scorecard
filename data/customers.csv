@@ -1,0 +1,8 @@
+customer_id,email,country,signup_date,lifetime_value
+1001,ada@example.com,US,2026-03-01,820.50
+1002,ben@example.com,CA,2026-03-04,420.00
+1003,,US,2026-03-06,199.99
+1004,cam@example.com,,2026-03-08,0
+1005,duplicate@example.com,GB,2026-03-10,510.00
+1005,duplicate@example.com,GB,2026-03-10,510.00
+1006,dia@example.com,US,invalid-date,240.00
